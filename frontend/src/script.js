@@ -3,7 +3,7 @@ class App extends React.Component{
 		super(props);
 		this.state = {isNumberDrawn: Array(76).fill(false),
 						cardNumber: [],
-						ws: new WebSocket('wss://gaudy-mango.glitch.me/'),
+						ws: new WebSocket('wss://localhost:8080/'),
 						chosenPattern: Array(25).fill(false),
 						cardMatches: Array(25).fill(' '),
 						mode: "idle",
